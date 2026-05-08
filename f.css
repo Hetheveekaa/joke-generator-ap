@@ -1,0 +1,26 @@
+body {
+    font-family: Arial;
+    background: #f4f4f4;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+}
+
+.container {
+    background: white;
+    padding: 30px;
+    border-radius: 10px;
+    text-align: center;
+    width: 400px;
+}
+
+#joke {
+    margin: 20px 0;
+    font-size: 18px;
+}
+
+button {
+    padding: 10px 20px;
+    cursor: pointer;
+}
